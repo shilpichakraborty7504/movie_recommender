@@ -27,7 +27,7 @@ movie-recommender/
 
 1. Clone the repo:
    ```
-   git clone https://github.com/YOUR_USERNAME/movie-recommender.git
+   git clone https://github.com/https://github.com/shilpichakraborty7504/movie_recommender.git/movie-recommender.git
    cd movie-recommender
    ```
 2. Install dependencies:
